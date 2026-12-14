@@ -13,6 +13,9 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${display.variable} ${sans.variable} antialiased scroll-smooth`}>
+      <head>
+        <script type="module" src="https://app.consentx.io/api/r6PNkO7Nm4/embed.js"></script>
+      </head>
       <body>{children}</body>
     </html>
   );
